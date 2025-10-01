@@ -1,0 +1,112 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(75, 179, 116, 1) 52%, rgba(31, 27, 19, 1) 96%);
+}
+
+.container {
+    width: 40%;
+    margin-top: 100px;
+    background-color: rgb(172, 175, 170);
+    border: none;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    width: auto;
+}
+
+button {
+    margin-left: 10px;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    padding: 10px;
+    width: 20%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.list {
+    margin-top: 30px !important;
+}
+
+li {
+    margin-bottom: 15px;
+    margin-left: -12px;
+    background-color: black !important;
+    color: white !important;
+    border: none !important;
+    list-style-type: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.list-items {
+    display: flex;
+}
+
+.list-items .list-item-list {
+    flex: 1;
+}
+
+.list-items .list-item-icons {
+    padding-left: 5px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#complete {
+    color: green;
+}
+
+#edit {
+    color: rgb(74, 74, 238);
+}
+
+#delete {
+    color: orange;
+}
+
+#list-item {
+    text-decoration: line-through;
+    opacity: 0.3;
+}
+
+.popup {
+    background: #ff0000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+    animation: fadeInOut 2s ease forwards;
+}
+
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    10% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+}
